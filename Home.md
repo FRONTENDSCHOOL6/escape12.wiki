@@ -7,5 +7,5 @@
 |[Github](https://github.com/KIMGEUNDU)|[Github](https://github.com/skawls)|[Github](https://github.com/JOSuYeoM)|  
 
 
-[Commit convention]()  
-[Coding convention]()  
+[📕 Commit convention]()  
+[📘 Coding convention]()  
