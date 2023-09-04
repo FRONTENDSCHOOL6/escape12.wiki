@@ -14,4 +14,4 @@
 
 ## 컨벤션  
 ### [📕 Commit convention](https://github.com/FRONTENDSCHOOL6/escape12/wiki/%F0%9F%93%95-Commit-convention)  
-### [📘 Coding convention]()  
+### [📘 Coding convention](https://github.com/FRONTENDSCHOOL6/escape12/wiki/%F0%9F%93%98-Coding-convention)  
