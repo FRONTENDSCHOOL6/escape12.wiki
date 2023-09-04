@@ -3,5 +3,5 @@
 
 |김건주|김남진|조수연|
 |------|---|---|
-|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/6bc40a65-8ec3-43a6-b7b5-da74d780c3ec" width="150px"/>|<img src="" width="300px"/>|<img src="" width="300px"/>|
-|[Github](https://github.com/KIMGEUNDU)|[Github]()|[Github]()|
+|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/9d7c9440-436f-47d3-bf94-19b0450b2cd5" width="150px"/>|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/4928fa1c-c5c3-4e86-9b27-b04e81f75a37" width="150px"/>|<img src="https://github.com/KIMGEUNDU/introduce-likelion6/assets/126174401/dcf4846a-44ea-479f-a9e1-ed1e2fab091f" width="150px"/>|
+|[Github](https://github.com/KIMGEUNDU)|[Github](https://github.com/skawls)|[Github]()|
