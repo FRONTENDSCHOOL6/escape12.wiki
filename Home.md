@@ -9,7 +9,7 @@
 ## 자료  
 ### [🎨 Figma](https://www.figma.com/file/n3TY1c9v8IT1pF6ZwgU0lN/%EA%B0%9C%EC%9D%B8%ED%94%BC%EA%B7%B8%EB%A7%88?type=design&node-id=364-8&mode=design&t=n6dXH474k4sFoWAR-0)  
 ### [🗄️ PocketHost](https://refresh.pockethost.io/_/?#/collections?collectionId=_pb_users_auth_&filter=&sort=-created)  
-### [🔥 기획발표 Canva](https://www.canva.com/design/DAFteBQdoJA/tJddpVOn8Zeuua5dxGqJzg/edit)  
+### [🔥 기획발표 Canva](https://www.canva.com/design/DAFteBQdoJA/tJddpVOn8Zeuua5dxGqJzg/view)  
 ### [🖼️ 결과발표 Canva]()
 
 ## 컨벤션  
