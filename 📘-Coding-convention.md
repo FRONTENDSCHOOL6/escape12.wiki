@@ -243,7 +243,7 @@ export default MyComponent;
 # 그 외
 
 * 화면 너비
-    - maxWidth : 600px , minWidth : 320px  
+    - `maxWidth : 600px` , `minWidth : 320px`  
 
 * 재사용 가능한 로직은 커스텀 훅 만들기 -> 만들고 바로 공유
 
