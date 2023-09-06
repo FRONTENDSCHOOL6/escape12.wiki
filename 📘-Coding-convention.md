@@ -207,7 +207,7 @@ export default {
 
 # 파일 코드 구조
 
-```import - const - 조건부랜더링 및 hook - return문```
+```import - propTypes - const - 조건부랜더링 및 hook - return문```
 
 ```
 import React from 'react';
