@@ -10,7 +10,7 @@
 ### [🎨 Figma](https://www.figma.com/file/n3TY1c9v8IT1pF6ZwgU0lN/%EA%B0%9C%EC%9D%B8%ED%94%BC%EA%B7%B8%EB%A7%88?type=design&node-id=364-8&mode=design&t=n6dXH474k4sFoWAR-0)  
 ### [🗄️ PocketHost](https://refresh.pockethost.io/_/?#/collections?collectionId=_pb_users_auth_&filter=&sort=-created)  
 ### [🔥 기획발표 Canva](https://www.canva.com/design/DAFteBQdoJA/tJddpVOn8Zeuua5dxGqJzg/view)  
-### [🖼️ 결과발표 Canva]()
+### [🖼️ 결과발표 Canva](https://www.canva.com/design/DAFvMNUmnyk/Aq4q661kw9KDjaOkJuftJg/view)
 
 ## 컨벤션  
 ### [📕 Commit convention](https://github.com/FRONTENDSCHOOL6/escape12/wiki/%F0%9F%93%95-Commit-convention)  
